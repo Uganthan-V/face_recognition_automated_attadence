@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+face_env/
+fetch.py
+
+# React
+node_modules/
+build/
+dist/
+*.log
+
+# VS Code or other editors
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Environment variables (if you have .env files)
+.env
